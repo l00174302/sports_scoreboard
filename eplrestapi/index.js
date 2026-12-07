@@ -26,4 +26,4 @@ app.get('/api/teams', (req, res) => {
   });
 });
 
-app.listen(5000, () => console.log('API running on http://localhost:5000'));
+app.listen(3306 , () => console.log('API running on http://localhost:3306'));
