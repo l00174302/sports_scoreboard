@@ -5,13 +5,7 @@ import Routes from './components/routes';
 
 function App() {
   const [teams, setTeams] = useState([]);
-  
- useEffect(() => {
-    fetch('http://localhost:8000/teams')
-      .then(res => res.json())
-      .then(data => setTeams(data))
-      .catch(err => console.error(err));
-  }, []);
+
 
   return (
     <div>
