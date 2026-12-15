@@ -8,7 +8,7 @@ interface RouteInfo {
   path: string;
 }
 
-function Routes() {
+function DefaultPage() {
   const routes: RouteInfo[] = [
     { description: "Get teams", path: "/teams" },
     { description: "Get results", path: "/results" },
@@ -89,4 +89,4 @@ const getRoute = async (path: string) => {
   );
 }
 
-export default Routes;
+export default DefaultPage;
