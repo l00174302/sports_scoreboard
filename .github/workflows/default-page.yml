@@ -1,0 +1,22 @@
+name: Default page test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  default-page:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: epl20162017
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: epl20162017/package-lock.json
+      - run: npm ci
+      - run: npx vitest run src/components/DefaultPage.test.tsx
