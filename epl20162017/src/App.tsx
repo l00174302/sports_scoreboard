@@ -7,6 +7,9 @@ import Results from './components/results';
 import MatchDetail from './components/matchDetail';
 import MatchShotData from './components/matchshotdata';
 import ResultsByWeek from './components/resultsbyweek';
+import Tables from './components/table';
+import TeamResults from './components/teamresults';
+import XTables from './components/xtable';
 
 function App() {
 
@@ -21,6 +24,9 @@ function App() {
         <Route path="/results/:id" element={<MatchDetail />} />
         <Route path="/matchShotData/:id" element={<MatchShotData />} />
         <Route path="/resultsByWeek/" element={<ResultsByWeek />} />
+        <Route path="/tables/" element={<Tables />} />
+        <Route path="/teamResults/:team/:season" element={<TeamResults />} />
+        <Route path="/xtables" element={<XTables />} />
       </Routes>
 
       <hr />
