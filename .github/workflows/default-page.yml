@@ -19,4 +19,4 @@ jobs:
           cache: npm
           cache-dependency-path: epl20162017/package-lock.json
       - run: npm ci
-      - run: npx vitest run src/components/DefaultPage.test.tsx
+      - run: npx vitest run src/components/defaultpage.test.tsx
