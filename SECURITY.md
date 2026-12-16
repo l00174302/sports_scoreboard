@@ -1,21 +1,29 @@
 # Security Policy
 
 ## Supported Versions
-
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+The Sports Scoreboard project is currently under development. Security updates will be provided for the latest stable version of the application.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Reporting a Vulnerability
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+If you discover a security vulnerability or potential security issue within the Sports Scoreboard project, please report it to the L00174302@atu.ie.
+
+When reporting a vulnerability, please include:
+
+A description of the vulnerability.
+Steps to reproduce the issue.
+The potential impact of the vulnerability.
+Any relevant screenshots or error messages.
+
+Please do not publicly disclose security vulnerabilities until they have been investigated by the project maintainers.
+
+Response Process
+
+Reports will be reviewed by the L00174302@atu.ie.
+
+An acknowledgement will be provided as soon as reasonably possible.
+If the vulnerability is accepted, the team will work on a fix and release an update where necessary.
+If the vulnerability is declined, an explanation will be provided.
+
+Thank you for helping keep the Sports Scoreboard project secure.
